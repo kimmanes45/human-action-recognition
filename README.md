@@ -15,4 +15,9 @@ This repository compares a statistical machine learning model (**PCA + RBF Suppo
 3. We need to set up the environment.
    Click **Runtime** at the top then **Change runtime type > T4 GPU > Save**.
 
-   
+### 3. Upload 'archive.zip' to Colab Files.
+1. Click the **Files** folder icon on the left sidebar of Google Colab
+2. Click the **Upload to session storage** icon and upload 'archive.zip' into '/content/' (so its path is '/content/archive.zip').
+3. Wait until the upload process circle finishes before running cells.
+
+
