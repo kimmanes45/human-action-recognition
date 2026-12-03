@@ -8,3 +8,11 @@ This repository compares a statistical machine learning model (**PCA + RBF Suppo
 1. Download the **Human Action Recognition (HAR)** dataset archive ('archive.zip') from Kaggle:
    'https://www.kaggle.com/datasets/meetnagadia/human-action-recognition-har-dataset'
 2. Keep the downloaded file named 'archive.zip'.
+
+### 2. Open the notebook in Google Colab
+1. Go to https://colab.research.google.com/
+2. Click **Upload notebook** then upload the HAR_MLProject.ipynb notebook.
+3. We need to set up the environment.
+   Click **Runtime** at the top then **Change runtime type > T4 GPU > Save**.
+
+   
