@@ -20,4 +20,6 @@ This repository compares a statistical machine learning model (**PCA + RBF Suppo
 2. Click the **Upload to session storage** icon and upload 'archive.zip' into '/content/' (so its path is '/content/archive.zip').
 3. Wait until the upload process circle finishes before running cells.
 
-
+### 4. Run All Cells
+1. Click **Runtime > Run all**.
+2. Setup cells will unzip the file for use.
